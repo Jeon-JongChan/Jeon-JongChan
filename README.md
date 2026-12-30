@@ -10,6 +10,7 @@ Building AI coding agent skills, developer tools (VS Code extensions & MCP), des
 ### AI Agent Skills & Developer Tools
 | Project | Description |
 | :--- | :--- |
+| [**asset-upgrade-skill**](https://github.com/Jeon-JongChan/asset-upgrade-skill) | `[Skills]` Agent skill for diagnosing and upgrading 2D/3D game assets in playable scenes (23 pipelines, 470 glossary terms) |
 | [**unvibe**](https://github.com/Jeon-JongChan/unvibe) | `[Skills]` Agent skill that turns vibe-coded projects into readable, call-order HTML walkthroughs |
 | [**redline-design**](https://github.com/Jeon-JongChan/redline-design) | `[Skills]` Zero-server, single-file HTML redline workbench & AI Agent Skill for iterative 2D/3D game asset design |
 | [**No-More-Skills---Game**](https://github.com/Jeon-JongChan/No-More-Skills---Game) | `[Skills]` 3-skill, engine-agnostic game dev meta-skill suite for AI coding agents (`nmsg`) |
