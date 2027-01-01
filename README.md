@@ -17,6 +17,7 @@ Building AI coding agent skills, developer tools (VS Code extensions & MCP), des
 | [**lightweight-graph-vscode**](https://github.com/Jeon-JongChan/lightweight-graph-vscode) | `[VS Code / MCP]` Build multilingual code graphs locally and explore via MCP, CLI, or VS Code extension |
 | [**lightweight-ai-account-switch-vscode**](https://github.com/Jeon-JongChan/lightweight-ai-account-switch-vscode) | `[VS Code]` Lightweight VS Code extension for switching multiple accounts in Antigravity & Codex |
 | [**desktop-mcp-container**](https://github.com/Jeon-JongChan/desktop-mcp-container) | `[MCP]` Container-isolated MCP server for safely controlling a remote desktop workspace |
+| [**vidscout**](https://github.com/Jeon-JongChan/vidscout) | `[Rust CLI / Skills]` Fast YouTube video search & multimodal extraction CLI (captions, Whisper STT, storyboards & range-streamed frames) |
 
 ### Data, Infra & Desktop Utilities
 | Project | Description |
