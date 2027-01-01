@@ -33,3 +33,23 @@ Building AI coding agent skills, developer tools (VS Code extensions & MCP), des
 | [**Chrome-Extension-Projects**](https://github.com/Jeon-JongChan/Chrome-Extension-Projects) | `[Chrome Ext]` Collection of lightweight Chrome extensions (including `BrowserDedup`) |
 | [**lightweight-korean-language-pack-cursor**](https://github.com/Jeon-JongChan/lightweight-korean-language-pack-cursor) | `[Cursor]` Lightweight Korean language pack for Cursor IDE |
 | [**Godot-Projects**](https://github.com/Jeon-JongChan/Godot-Projects) | `[Game / Godot]` Game projects built with Godot Engine & GDScript |
+
+---
+
+## Deprecated / Archived Projects
+
+> 더 이상 개발 및 유지보수하지 않는 프로젝트입니다. (No longer actively developed or maintained.)
+
+| Project | Description |
+| :--- | :--- |
+| [**Jules-Code**](https://github.com/Jeon-JongChan/Jules-Code) | `[Android / Deprecated]` Android app for managing Google Jules coding tasks on mobile |
+| [**Local_RAG_Server**](https://github.com/Jeon-JongChan/Local_RAG_Server) | `[Python / AI / Deprecated]` Local PDF document RAG server (FAISS, BM25, Qwen3-Embedding, llama.cpp) |
+| [**nextJs_project**](https://github.com/Jeon-JongChan/nextJs_project) | `[Next.js / Archived]` Collection of Next.js 14 personal web projects |
+| [**web**](https://github.com/Jeon-JongChan/web) | `[Laravel / Archived]` Web front-end & back-end project built with Laravel 5.8 |
+| [**JSproject**](https://github.com/Jeon-JongChan/JSproject) | `[JavaScript / Archived]` Collection of personal JavaScript & Chrome extension projects |
+| [**termux_setting**](https://github.com/Jeon-JongChan/termux_setting) | `[Shell / Archived]` Shell scripts for Termux & proot setup on Android tablets |
+| [**community**](https://github.com/Jeon-JongChan/community) | `[React / Archived]` Community web app prototype built with React, Firebase & Node.js |
+| [**UniversityCode**](https://github.com/Jeon-JongChan/UniversityCode) | `[C / Archived]` Archive of university computer science coursework & study code |
+| [**Game_RabbitTwo**](https://github.com/Jeon-JongChan/Game_RabbitTwo) | `[Unity / C# / Archived]` 3rd Unity game prototype project |
+| [**Programmers**](https://github.com/Jeon-JongChan/Programmers) | `[C++ / Java / Archived]` Coding test & algorithm problem solutions (Programmers) |
+| [**HackerTon**](https://github.com/Jeon-JongChan/HackerTon) | `[Java / Archived]` Past hackathon Java project archive |
