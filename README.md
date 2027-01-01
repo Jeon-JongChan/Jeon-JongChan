@@ -22,6 +22,7 @@ Building AI coding agent skills, developer tools (VS Code extensions & MCP), des
 ### Data, Infra & Desktop Utilities
 | Project | Description |
 | :--- | :--- |
+| [**NetScope**](https://github.com/Jeon-JongChan/NetScope) | `[Desktop / CLI / Network]` Local-first network observation, packet analysis & forensic workbench built with Rust & Tauri v2 (PCAP, TShark, Signed Wasm, NetFlow/IPFIX) |
 | [**KAFKA-V-CONSOLE**](https://github.com/Jeon-JongChan/KAFKA-V-CONSOLE) | `[Desktop / Infra]` Lightweight Kafka desktop/web console with visualization built on Go, Wails & `franz-go` |
 | [**AI-Labeling-Human**](https://github.com/Jeon-JongChan/AI-Labeling-Human) | `[Web Tool / AI]` Standalone web tool for PDF extraction and manual/AI data labeling with EasyOCR & VLM |
 | [**TrafficMonitor_SecurityFix**](https://github.com/Jeon-JongChan/TrafficMonitor_SecurityFix) | `[Windows]` TrafficMonitor Windows security fix replacing WinRing0 with PawnIO-based LibreHardwareMonitorLib |
